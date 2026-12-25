@@ -55,6 +55,27 @@
       background-image: radial-gradient(circle at 90% -10%, rgba(255, 255, 255, 0.22) 0%, transparent 45%),
                         radial-gradient(circle at 10% 110%, rgba(255, 255, 255, 0.12) 0%, transparent 40%);
     }
+    .app-logo-box {
+      position: relative;
+      flex-shrink: 0;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      padding: 4px;
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+    }
+    .app-logo-box img {
+      width: 100%;
+      height: 100%;
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+      border-radius: 10px;
+    }
     @keyframes fadeUp {
       from { opacity: 0; transform: translateY(14px); }
       to { opacity: 1; transform: translateY(0); }
@@ -132,13 +153,11 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
 
         <!-- 1. BUKU SAKU -->
-        <a href="https://reefunique.github.io/Buku-Saku/" class="app-card animate-fade-up delay-1 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-indigo-500/15 flex flex-col">
-          <div class="card-header-pattern bg-gradient-to-br from-indigo-600 via-violet-600 to-purple-600 p-5 h-32 flex flex-col justify-between relative">
-            <div class="flex items-start justify-between">
-              <div data-app-icon="buku-saku" data-fallback-icon="notebook-pen" class="w-14 h-14 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/25 flex items-center justify-center text-white overflow-hidden">
-                <i data-lucide="notebook-pen" class="w-6 h-6"></i>
-              </div>
-              <span class="px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-sm border border-white/20 text-[10px] font-bold uppercase tracking-wider text-white">
+        <a href="https://reefunique.github.io/Buku-Saku/" class="app-card animate-fade-up delay-1 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-blue-900/20 flex flex-col">
+          <div class="card-header-pattern bg-gradient-to-br from-[#0F3D8A] via-[#1D5FD1] to-[#EAB308] p-5 h-32 flex flex-col justify-between relative overflow-hidden">
+            <div class="flex items-start justify-between gap-2">
+              <div data-app-icon="buku-saku" class="app-logo-box w-14 h-14 rounded-2xl"></div>
+              <span class="px-2.5 py-1 rounded-full bg-[#0F3D8A]/75 backdrop-blur-sm border border-amber-300/40 text-[10px] font-bold uppercase tracking-wider text-amber-200 shrink-0">
                 Pribadi
               </span>
             </div>
@@ -146,14 +165,14 @@
           </div>
           <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
-              <h4 class="text-lg font-extrabold text-slate-900 dark:text-white tracking-tight">Buku Saku</h4>
+              <h4 class="text-lg font-extrabold text-[#0F3D8A] dark:text-blue-300 tracking-tight">Buku Saku</h4>
               <p class="text-xs text-slate-500 dark:text-slate-400 mt-2 leading-relaxed">
                 Catat pemasukan, pengeluaran, batas anggaran bulanan, dana darurat, dan target tabungan pribadi.
               </p>
             </div>
-            <div class="mt-6 pt-3.5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-indigo-600 dark:text-indigo-400">
+            <div class="mt-6 pt-3.5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-[#0F3D8A] dark:text-amber-300">
               <span>Buka Buku Saku</span>
-              <span class="w-7 h-7 rounded-full bg-indigo-50 dark:bg-indigo-950/70 flex items-center justify-center group-hover:bg-indigo-600 group-hover:text-white transition-colors">
+              <span class="w-7 h-7 rounded-full bg-blue-50 dark:bg-blue-950/70 text-[#0F3D8A] dark:text-amber-300 flex items-center justify-center group-hover:bg-[#0F3D8A] group-hover:text-white transition-colors">
                 <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
               </span>
             </div>
@@ -161,13 +180,11 @@
         </a>
 
         <!-- 2. BUKU KAS MODERN -->
-        <a href="https://muhammadwahyuramadhan.github.io/Buku-Kas-Modern/" class="app-card animate-fade-up delay-2 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-blue-500/15 flex flex-col">
-          <div class="card-header-pattern bg-gradient-to-br from-blue-600 via-blue-600 to-cyan-500 p-5 h-32 flex flex-col justify-between relative">
-            <div class="flex items-start justify-between">
-              <div data-app-icon="buku-kas" data-fallback-icon="receipt-text" class="w-14 h-14 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/25 flex items-center justify-center text-white overflow-hidden">
-                <i data-lucide="receipt-text" class="w-6 h-6"></i>
-              </div>
-              <span class="px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-sm border border-white/20 text-[10px] font-bold uppercase tracking-wider text-white">
+        <a href="https://muhammadwahyuramadhan.github.io/Buku-Kas-Modern/" class="app-card animate-fade-up delay-2 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-cyan-500/20 flex flex-col">
+          <div class="card-header-pattern bg-gradient-to-br from-[#0028D4] via-[#0066FF] to-[#00E5FF] p-5 h-32 flex flex-col justify-between relative overflow-hidden">
+            <div class="flex items-start justify-between gap-2">
+              <div data-app-icon="buku-kas" class="app-logo-box w-14 h-14 rounded-2xl"></div>
+              <span class="px-2.5 py-1 rounded-full bg-[#0028D4]/70 backdrop-blur-sm border border-cyan-200/40 text-[10px] font-bold uppercase tracking-wider text-cyan-100 shrink-0">
                 Kas &amp; Iuran
               </span>
             </div>
@@ -175,14 +192,14 @@
           </div>
           <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
-              <h4 class="text-lg font-extrabold text-slate-900 dark:text-white tracking-tight">Buku Kas Modern</h4>
+              <h4 class="text-lg font-extrabold text-[#0028D4] dark:text-cyan-300 tracking-tight">Buku Kas Modern</h4>
               <p class="text-xs text-slate-500 dark:text-slate-400 mt-2 leading-relaxed">
                 Kelola kas transparan, status iuran anggota, rekening pembayaran, kuitansi digital, dan laporan Excel.
               </p>
             </div>
-            <div class="mt-6 pt-3.5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-blue-600 dark:text-blue-400">
+            <div class="mt-6 pt-3.5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-[#0066FF] dark:text-cyan-300">
               <span>Buka Buku Kas</span>
-              <span class="w-7 h-7 rounded-full bg-blue-50 dark:bg-blue-950/70 flex items-center justify-center group-hover:bg-blue-600 group-hover:text-white transition-colors">
+              <span class="w-7 h-7 rounded-full bg-cyan-50 dark:bg-cyan-950/70 text-[#0066FF] dark:text-cyan-300 flex items-center justify-center group-hover:bg-[#0066FF] group-hover:text-white transition-colors">
                 <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
               </span>
             </div>
@@ -190,13 +207,11 @@
         </a>
 
         <!-- 3. BUKUBRILINK -->
-        <a href="./bukubrilink.html" class="app-card animate-fade-up delay-3 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-orange-500/15 flex flex-col">
-          <div class="card-header-pattern bg-gradient-to-br from-[#003366] via-[#00529C] to-[#F37021] p-5 h-32 flex flex-col justify-between relative">
-            <div class="flex items-start justify-between">
-              <div data-app-icon="bukubrilink" data-fallback-icon="arrow-left-right" class="w-14 h-14 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/25 flex items-center justify-center text-white overflow-hidden">
-                <i data-lucide="arrow-left-right" class="w-6 h-6"></i>
-              </div>
-              <span class="px-2.5 py-1 rounded-full bg-[#F37021] border border-white/20 text-[10px] font-bold uppercase tracking-wider text-white shadow-sm">
+        <a href="./bukubrilink.html" class="app-card animate-fade-up delay-3 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-orange-500/20 flex flex-col">
+          <div class="card-header-pattern bg-gradient-to-br from-[#003366] via-[#00529C] to-[#F37021] p-5 h-32 flex flex-col justify-between relative overflow-hidden">
+            <div class="flex items-start justify-between gap-2">
+              <div data-app-icon="bukubrilink" class="app-logo-box w-14 h-14 rounded-2xl"></div>
+              <span class="px-2.5 py-1 rounded-full bg-[#F37021] border border-white/20 text-[10px] font-bold uppercase tracking-wider text-white shadow-sm shrink-0">
                 Agen BRI
               </span>
             </div>
@@ -235,13 +250,11 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
 
         <!-- 4. PORTOFOLIO -->
-        <a href="https://muhammadwahyuramadhan.github.io/portofolio/" class="app-card animate-fade-up delay-1 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-slate-500/15 flex flex-col">
-          <div class="card-header-pattern bg-gradient-to-br from-slate-800 via-slate-700 to-zinc-600 p-4 h-28 flex flex-col justify-between relative">
-            <div class="flex items-start justify-between">
-              <div data-app-icon="portofolio" data-fallback-icon="folder-kanban" class="w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/25 flex items-center justify-center text-white overflow-hidden">
-                <i data-lucide="folder-kanban" class="w-5 h-5"></i>
-              </div>
-              <span class="px-2 py-0.5 rounded-full bg-white/20 text-[10px] font-bold uppercase tracking-wider text-white">
+        <a href="https://muhammadwahyuramadhan.github.io/portofolio/" class="app-card animate-fade-up delay-1 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-teal-700/20 flex flex-col">
+          <div class="card-header-pattern bg-gradient-to-br from-[#115E59] via-[#0F766E] to-[#EA580C] p-4 h-28 flex flex-col justify-between relative overflow-hidden">
+            <div class="flex items-start justify-between gap-2">
+              <div data-app-icon="portofolio" class="app-logo-box w-12 h-12 rounded-2xl"></div>
+              <span class="px-2 py-0.5 rounded-full bg-[#EA580C]/90 text-[10px] font-bold uppercase tracking-wider text-white shrink-0">
                 Profil
               </span>
             </div>
@@ -249,12 +262,12 @@
           </div>
           <div class="p-4 flex-1 flex flex-col justify-between">
             <div>
-              <h4 class="text-base font-extrabold text-slate-900 dark:text-white tracking-tight">Portofolio</h4>
+              <h4 class="text-base font-extrabold text-[#115E59] dark:text-teal-300 tracking-tight">Portofolio</h4>
               <p class="text-xs text-slate-500 dark:text-slate-400 mt-1.5 leading-relaxed">
                 Ringkasan proyek, automasi, dan dokumentasi karya untuk kebutuhan HRD maupun klien.
               </p>
             </div>
-            <div class="mt-5 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-slate-700 dark:text-slate-300">
+            <div class="mt-5 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-[#0F766E] dark:text-orange-300">
               <span>Buka Portofolio</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </div>
@@ -262,13 +275,11 @@
         </a>
 
         <!-- 5. KONVERSI DOKUMEN -->
-        <a href="https://muhammadwahyuramadhan.github.io/konverd/" class="app-card animate-fade-up delay-2 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-emerald-500/15 flex flex-col">
-          <div class="card-header-pattern bg-gradient-to-br from-emerald-600 via-teal-600 to-cyan-600 p-4 h-28 flex flex-col justify-between relative">
-            <div class="flex items-start justify-between">
-              <div data-app-icon="konversi" data-fallback-icon="files" class="w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/25 flex items-center justify-center text-white overflow-hidden">
-                <i data-lucide="files" class="w-5 h-5"></i>
-              </div>
-              <span class="px-2 py-0.5 rounded-full bg-white/20 text-[10px] font-bold uppercase tracking-wider text-white">
+        <a href="https://muhammadwahyuramadhan.github.io/konverd/" class="app-card animate-fade-up delay-2 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-sky-700/20 flex flex-col">
+          <div class="card-header-pattern bg-gradient-to-br from-[#0F3557] via-[#0284C7] to-[#D97706] p-4 h-28 flex flex-col justify-between relative overflow-hidden">
+            <div class="flex items-start justify-between gap-2">
+              <div data-app-icon="konversi" class="app-logo-box w-12 h-12 rounded-2xl"></div>
+              <span class="px-2 py-0.5 rounded-full bg-[#0F3557]/80 border border-amber-300/35 text-[10px] font-bold uppercase tracking-wider text-amber-200 shrink-0">
                 Utilitas
               </span>
             </div>
@@ -276,12 +287,12 @@
           </div>
           <div class="p-4 flex-1 flex flex-col justify-between">
             <div>
-              <h4 class="text-base font-extrabold text-slate-900 dark:text-white tracking-tight">Konversi Dokumen</h4>
+              <h4 class="text-base font-extrabold text-[#0F3557] dark:text-sky-300 tracking-tight">Konversi Dokumen</h4>
               <p class="text-xs text-slate-500 dark:text-slate-400 mt-1.5 leading-relaxed">
                 Konversi file foto, kompres/gabung PDF, serta unduhan lokal langsung untuk dokumen kerja.
               </p>
             </div>
-            <div class="mt-5 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-emerald-600 dark:text-emerald-400">
+            <div class="mt-5 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-[#0284C7] dark:text-amber-300">
               <span>Buka Konversi</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </div>
@@ -289,13 +300,11 @@
         </a>
 
         <!-- 6. BLOOM-BOUQUET -->
-        <a href="https://reefunique.github.io/Bloom-Bouquet.id/" class="app-card animate-fade-up delay-3 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-rose-500/15 flex flex-col">
-          <div class="card-header-pattern bg-gradient-to-br from-rose-500 via-pink-500 to-amber-400 p-4 h-28 flex flex-col justify-between relative">
-            <div class="flex items-start justify-between">
-              <div data-app-icon="bouquet" data-fallback-icon="sparkles" class="w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/25 flex items-center justify-center text-white overflow-hidden">
-                <i data-lucide="sparkles" class="w-5 h-5"></i>
-              </div>
-              <span class="px-2 py-0.5 rounded-full bg-white/20 text-[10px] font-bold uppercase tracking-wider text-white">
+        <a href="https://reefunique.github.io/Bloom-Bouquet.id/" class="app-card animate-fade-up delay-3 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-rose-900/20 flex flex-col">
+          <div class="card-header-pattern bg-gradient-to-br from-[#881337] via-[#BE185D] to-[#D6B48C] p-4 h-28 flex flex-col justify-between relative overflow-hidden">
+            <div class="flex items-start justify-between gap-2">
+              <div data-app-icon="bouquet" class="app-logo-box w-12 h-12 rounded-2xl"></div>
+              <span class="px-2 py-0.5 rounded-full bg-[#881337]/80 border border-amber-200/40 text-[10px] font-bold uppercase tracking-wider text-amber-100 shrink-0">
                 Katalog
               </span>
             </div>
@@ -303,12 +312,12 @@
           </div>
           <div class="p-4 flex-1 flex flex-col justify-between">
             <div>
-              <h4 class="text-base font-extrabold text-slate-900 dark:text-white tracking-tight">Bloom-Bouquet</h4>
+              <h4 class="text-base font-extrabold text-[#881337] dark:text-rose-300 tracking-tight">Bloom-Bouquet</h4>
               <p class="text-xs text-slate-500 dark:text-slate-400 mt-1.5 leading-relaxed">
                 Kelola katalog buket, harga paket, dan rekap pesanan pelanggan dengan cepat.
               </p>
             </div>
-            <div class="mt-5 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-rose-600 dark:text-rose-400">
+            <div class="mt-5 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-[#9D174D] dark:text-amber-200">
               <span>Buka Bloom-Bouquet</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </div>
@@ -316,13 +325,11 @@
         </a>
 
         <!-- 7. INVENTORY BARANG -->
-        <a href="https://reefunique.github.io/Inventory-Barang/" class="app-card animate-fade-up delay-4 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-amber-500/15 flex flex-col">
-          <div class="card-header-pattern bg-gradient-to-br from-amber-600 via-orange-500 to-yellow-500 p-4 h-28 flex flex-col justify-between relative">
-            <div class="flex items-start justify-between">
-              <div data-app-icon="inventory" data-fallback-icon="boxes" class="w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/25 flex items-center justify-center text-white overflow-hidden">
-                <i data-lucide="boxes" class="w-5 h-5"></i>
-              </div>
-              <span class="px-2 py-0.5 rounded-full bg-white/20 text-[10px] font-bold uppercase tracking-wider text-white">
+        <a href="https://reefunique.github.io/Inventory-Barang/" class="app-card animate-fade-up delay-4 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-emerald-800/20 flex flex-col">
+          <div class="card-header-pattern bg-gradient-to-br from-[#1E3A5F] via-[#15803D] to-[#EA580C] p-4 h-28 flex flex-col justify-between relative overflow-hidden">
+            <div class="flex items-start justify-between gap-2">
+              <div data-app-icon="inventory" class="app-logo-box w-12 h-12 rounded-2xl"></div>
+              <span class="px-2 py-0.5 rounded-full bg-[#1E3A5F]/85 border border-emerald-300/35 text-[10px] font-bold uppercase tracking-wider text-emerald-200 shrink-0">
                 Stok
               </span>
             </div>
@@ -330,12 +337,12 @@
           </div>
           <div class="p-4 flex-1 flex flex-col justify-between">
             <div>
-              <h4 class="text-base font-extrabold text-slate-900 dark:text-white tracking-tight">Inventory Barang</h4>
+              <h4 class="text-base font-extrabold text-[#1E3A5F] dark:text-emerald-300 tracking-tight">Inventory Barang</h4>
               <p class="text-xs text-slate-500 dark:text-slate-400 mt-1.5 leading-relaxed">
                 Pantau stok masuk-keluar, kondisi barang, dan rekap inventaris di layar HP maupun laptop.
               </p>
             </div>
-            <div class="mt-5 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-amber-600 dark:text-amber-400">
+            <div class="mt-5 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold text-[#15803D] dark:text-orange-300">
               <span>Buka Inventory</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </div>
@@ -355,77 +362,63 @@
     const THEME_KEY = 'sentra_portal_theme';
     let deferredInstallPrompt = null;
 
-    // Urutan prioritas logo:
-    // 1. URL/path lokal di repo Sentra (misal ./logos/...) bila sudah di-upload
-    // 2. Fallback ke URL GitHub Pages tiap modul
-    // 3. Jika gagal dimuat, otomatis kembali ke ikon Lucide
+    // Semua kartu wajib memakai logo gambar (prioritas: ./logos/... di repo Sentra -> URL GitHub Pages -> ./logo-sentra.png)
     const APP_LOGOS = {
       'buku-saku': [
         './logos/logo-buku-saku.png',
-        'https://reefunique.github.io/Buku-Saku/logo-buku%20saku.png'
+        'https://reefunique.github.io/Buku-Saku/logo-buku%20saku.png',
+        './logo-sentra.png'
       ],
       'buku-kas': [
         './logos/logo-buku-kas-modern.png',
-        'https://muhammadwahyuramadhan.github.io/Buku-Kas-Modern/logo-buku%20kas%20modren.png'
+        'https://muhammadwahyuramadhan.github.io/Buku-Kas-Modern/logo-buku%20kas%20modren.png',
+        './logo-sentra.png'
       ],
       'bukubrilink': [
-        './logos/bukubrilink.png'
+        './logos/bukubrilink.png',
+        './logo-sentra.png'
       ],
       'portofolio': [
         './logos/logo-portofolio.jpg',
-        'https://muhammadwahyuramadhan.github.io/portofolio/logo-portofolio.png'
+        'https://muhammadwahyuramadhan.github.io/portofolio/logo-portofolio.png',
+        './logo-sentra.png'
       ],
       'konversi': [
         './logos/logo-konverd-dokumen.png',
-        'https://muhammadwahyuramadhan.github.io/konverd/logo-mwr.png'
+        'https://muhammadwahyuramadhan.github.io/konverd/logo-mwr.png',
+        './logo-sentra.png'
       ],
       'bouquet': [
         './logos/logo-bouquet.jpg',
-        'https://reefunique.github.io/Bloom-Bouquet.id/logos-bouquet.png'
+        'https://reefunique.github.io/Bloom-Bouquet.id/logos-bouquet.png',
+        './logo-sentra.png'
       ],
       'inventory': [
         './logos/logo-inventaris-barang.png',
-        'https://reefunique.github.io/Inventory-Barang/logo-inventory%20barang.png'
+        'https://reefunique.github.io/Inventory-Barang/logo-inventory%20barang.png',
+        './logo-sentra.png'
       ]
     };
 
     function applyAppLogos() {
       document.querySelectorAll('[data-app-icon]').forEach((box) => {
         const key = box.getAttribute('data-app-icon');
-        const fallbackIcon = box.getAttribute('data-fallback-icon') || 'app-window';
-        const candidates = (APP_LOGOS[key] || []).filter(Boolean);
-
-        if (!candidates.length) return;
+        const candidates = (APP_LOGOS[key] || ['./logo-sentra.png']).filter(Boolean);
 
         let idx = 0;
         const img = document.createElement('img');
-        img.alt = key;
-        img.className = 'w-full h-full object-contain rounded-xl';
-
-        const restoreLucide = () => {
-          box.className = box.className
-            .replace('bg-white p-1 border-white/40 shadow-sm', 'bg-white/20 backdrop-blur-sm border-white/25 text-white');
-          box.innerHTML = `<i data-lucide="${fallbackIcon}" class="w-5 h-5"></i>`;
-          lucide.createIcons();
-        };
-
-        img.onload = () => {
-          box.classList.remove('bg-white/20', 'backdrop-blur-sm', 'border-white/25', 'text-white');
-          box.classList.add('bg-white', 'p-1', 'border-white/40', 'shadow-sm');
-          box.innerHTML = '';
-          box.appendChild(img);
-        };
+        img.alt = `Logo ${key}`;
 
         img.onerror = () => {
           idx += 1;
           if (idx < candidates.length) {
             img.src = candidates[idx];
-          } else {
-            restoreLucide();
           }
         };
 
         img.src = candidates[0];
+        box.innerHTML = '';
+        box.appendChild(img);
       });
     }
 

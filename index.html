@@ -62,10 +62,6 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      background: #ffffff;
-      padding: 4px;
-      border: 1px solid rgba(255, 255, 255, 0.55);
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
     }
     .app-logo-box img {
       width: 100%;
@@ -74,7 +70,6 @@
       max-height: 100%;
       object-fit: contain;
       display: block;
-      border-radius: 10px;
     }
     @keyframes fadeUp {
       from { opacity: 0; transform: translateY(14px); }
@@ -156,7 +151,9 @@
         <a href="https://reefunique.github.io/Buku-Saku/" class="app-card animate-fade-up delay-1 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-blue-900/20 flex flex-col">
           <div class="card-header-pattern bg-gradient-to-br from-[#0F3D8A] via-[#1D5FD1] to-[#EAB308] p-5 h-32 flex flex-col justify-between relative overflow-hidden">
             <div class="flex items-start justify-between gap-2">
-              <div data-app-icon="buku-saku" class="app-logo-box w-14 h-14 rounded-2xl"></div>
+              <div data-app-icon="buku-saku" data-fallback-icon="notebook-pen" class="app-logo-box w-14 h-14 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/25 text-white">
+                <i data-lucide="notebook-pen" class="w-6 h-6"></i>
+              </div>
               <span class="px-2.5 py-1 rounded-full bg-[#0F3D8A]/75 backdrop-blur-sm border border-amber-300/40 text-[10px] font-bold uppercase tracking-wider text-amber-200 shrink-0">
                 Pribadi
               </span>
@@ -183,7 +180,9 @@
         <a href="https://muhammadwahyuramadhan.github.io/Buku-Kas-Modern/" class="app-card animate-fade-up delay-2 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-cyan-500/20 flex flex-col">
           <div class="card-header-pattern bg-gradient-to-br from-[#0028D4] via-[#0066FF] to-[#00E5FF] p-5 h-32 flex flex-col justify-between relative overflow-hidden">
             <div class="flex items-start justify-between gap-2">
-              <div data-app-icon="buku-kas" class="app-logo-box w-14 h-14 rounded-2xl"></div>
+              <div data-app-icon="buku-kas" data-fallback-icon="receipt-text" class="app-logo-box w-14 h-14 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/25 text-white">
+                <i data-lucide="receipt-text" class="w-6 h-6"></i>
+              </div>
               <span class="px-2.5 py-1 rounded-full bg-[#0028D4]/70 backdrop-blur-sm border border-cyan-200/40 text-[10px] font-bold uppercase tracking-wider text-cyan-100 shrink-0">
                 Kas &amp; Iuran
               </span>
@@ -210,7 +209,9 @@
         <a href="./bukubrilink.html" class="app-card animate-fade-up delay-3 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-orange-500/20 flex flex-col">
           <div class="card-header-pattern bg-gradient-to-br from-[#003366] via-[#00529C] to-[#F37021] p-5 h-32 flex flex-col justify-between relative overflow-hidden">
             <div class="flex items-start justify-between gap-2">
-              <div data-app-icon="bukubrilink" class="app-logo-box w-14 h-14 rounded-2xl"></div>
+              <div data-app-icon="bukubrilink" data-fallback-icon="arrow-left-right" class="app-logo-box w-14 h-14 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/25 text-white">
+                <i data-lucide="arrow-left-right" class="w-6 h-6"></i>
+              </div>
               <span class="px-2.5 py-1 rounded-full bg-[#F37021] border border-white/20 text-[10px] font-bold uppercase tracking-wider text-white shadow-sm shrink-0">
                 Agen BRI
               </span>
@@ -253,7 +254,9 @@
         <a href="https://muhammadwahyuramadhan.github.io/portofolio/" class="app-card animate-fade-up delay-1 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-teal-700/20 flex flex-col">
           <div class="card-header-pattern bg-gradient-to-br from-[#115E59] via-[#0F766E] to-[#EA580C] p-4 h-28 flex flex-col justify-between relative overflow-hidden">
             <div class="flex items-start justify-between gap-2">
-              <div data-app-icon="portofolio" class="app-logo-box w-12 h-12 rounded-2xl"></div>
+              <div data-app-icon="portofolio" data-fallback-icon="folder-kanban" class="app-logo-box w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/25 text-white">
+                <i data-lucide="folder-kanban" class="w-5 h-5"></i>
+              </div>
               <span class="px-2 py-0.5 rounded-full bg-[#EA580C]/90 text-[10px] font-bold uppercase tracking-wider text-white shrink-0">
                 Profil
               </span>
@@ -278,7 +281,9 @@
         <a href="https://muhammadwahyuramadhan.github.io/konverd/" class="app-card animate-fade-up delay-2 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-sky-700/20 flex flex-col">
           <div class="card-header-pattern bg-gradient-to-br from-[#0F3557] via-[#0284C7] to-[#D97706] p-4 h-28 flex flex-col justify-between relative overflow-hidden">
             <div class="flex items-start justify-between gap-2">
-              <div data-app-icon="konversi" class="app-logo-box w-12 h-12 rounded-2xl"></div>
+              <div data-app-icon="konversi" data-fallback-icon="files" class="app-logo-box w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/25 text-white">
+                <i data-lucide="files" class="w-5 h-5"></i>
+              </div>
               <span class="px-2 py-0.5 rounded-full bg-[#0F3557]/80 border border-amber-300/35 text-[10px] font-bold uppercase tracking-wider text-amber-200 shrink-0">
                 Utilitas
               </span>
@@ -303,7 +308,9 @@
         <a href="https://reefunique.github.io/Bloom-Bouquet.id/" class="app-card animate-fade-up delay-3 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-rose-900/20 flex flex-col">
           <div class="card-header-pattern bg-gradient-to-br from-[#881337] via-[#BE185D] to-[#D6B48C] p-4 h-28 flex flex-col justify-between relative overflow-hidden">
             <div class="flex items-start justify-between gap-2">
-              <div data-app-icon="bouquet" class="app-logo-box w-12 h-12 rounded-2xl"></div>
+              <div data-app-icon="bouquet" data-fallback-icon="sparkles" class="app-logo-box w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/25 text-white">
+                <i data-lucide="sparkles" class="w-5 h-5"></i>
+              </div>
               <span class="px-2 py-0.5 rounded-full bg-[#881337]/80 border border-amber-200/40 text-[10px] font-bold uppercase tracking-wider text-amber-100 shrink-0">
                 Katalog
               </span>
@@ -328,7 +335,9 @@
         <a href="https://reefunique.github.io/Inventory-Barang/" class="app-card animate-fade-up delay-4 group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-md shadow-slate-200/50 dark:shadow-none hover:shadow-xl hover:shadow-emerald-800/20 flex flex-col">
           <div class="card-header-pattern bg-gradient-to-br from-[#1E3A5F] via-[#15803D] to-[#EA580C] p-4 h-28 flex flex-col justify-between relative overflow-hidden">
             <div class="flex items-start justify-between gap-2">
-              <div data-app-icon="inventory" class="app-logo-box w-12 h-12 rounded-2xl"></div>
+              <div data-app-icon="inventory" data-fallback-icon="boxes" class="app-logo-box w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/25 text-white">
+                <i data-lucide="boxes" class="w-5 h-5"></i>
+              </div>
               <span class="px-2 py-0.5 rounded-full bg-[#1E3A5F]/85 border border-emerald-300/35 text-[10px] font-bold uppercase tracking-wider text-emerald-200 shrink-0">
                 Stok
               </span>
@@ -362,63 +371,76 @@
     const THEME_KEY = 'sentra_portal_theme';
     let deferredInstallPrompt = null;
 
-    // Semua kartu wajib memakai logo gambar (prioritas: ./logos/... di repo Sentra -> URL GitHub Pages -> ./logo-sentra.png)
+    // Prioritas logo:
+    // 1. Folder lokal ./logos/... di repo Sentra (jika sudah di-upload)
+    // 2. Fallback URL GitHub Pages tiap aplikasi
+    // 3. Fallback ikon Lucide jika gagal dimuat
     const APP_LOGOS = {
       'buku-saku': [
         './logos/logo-buku-saku.png',
-        'https://reefunique.github.io/Buku-Saku/logo-buku%20saku.png',
-        './logo-sentra.png'
+        'https://reefunique.github.io/Buku-Saku/logo-buku%20saku.png'
       ],
       'buku-kas': [
         './logos/logo-buku-kas-modern.png',
-        'https://muhammadwahyuramadhan.github.io/Buku-Kas-Modern/logo-buku%20kas%20modren.png',
-        './logo-sentra.png'
+        'https://muhammadwahyuramadhan.github.io/Buku-Kas-Modern/logo-buku%20kas%20modren.png'
       ],
       'bukubrilink': [
-        './logos/bukubrilink.png',
-        './logo-sentra.png'
+        './logos/bukubrilink.png'
       ],
       'portofolio': [
-        './logos/logo-portofolio.jpg',
-        'https://muhammadwahyuramadhan.github.io/portofolio/logo-portofolio.png',
-        './logo-sentra.png'
+        './logos/logo-portofolio.png',
+        'https://muhammadwahyuramadhan.github.io/portofolio/logo-portofolio.png'
       ],
       'konversi': [
         './logos/logo-konverd-dokumen.png',
-        'https://muhammadwahyuramadhan.github.io/konverd/logo-mwr.png',
-        './logo-sentra.png'
+        'https://muhammadwahyuramadhan.github.io/konverd/logo-Konverd dokumen.png'
       ],
       'bouquet': [
-        './logos/logo-bouquet.jpg',
-        'https://reefunique.github.io/Bloom-Bouquet.id/logos-bouquet.png',
-        './logo-sentra.png'
+        './logos/logo-bouquet.png',
+        'https://reefunique.github.io/Bloom-Bouquet.id/logo-bouquet.png'
       ],
       'inventory': [
         './logos/logo-inventaris-barang.png',
-        'https://reefunique.github.io/Inventory-Barang/logo-inventory%20barang.png',
-        './logo-sentra.png'
+        'https://reefunique.github.io/Inventory-Barang/logo-inventory barang.png'
       ]
     };
 
     function applyAppLogos() {
       document.querySelectorAll('[data-app-icon]').forEach((box) => {
         const key = box.getAttribute('data-app-icon');
-        const candidates = (APP_LOGOS[key] || ['./logo-sentra.png']).filter(Boolean);
+        const fallbackIcon = box.getAttribute('data-fallback-icon') || 'app-window';
+        const candidates = (APP_LOGOS[key] || []).filter(Boolean);
+
+        if (!candidates.length) return;
 
         let idx = 0;
         const img = document.createElement('img');
-        img.alt = `Logo ${key}`;
+        img.alt = key;
+
+        const restoreLucide = () => {
+          box.classList.remove('bg-white', 'p-1', 'border-white/40', 'shadow-sm');
+          box.classList.add('bg-white/20', 'backdrop-blur-sm', 'border-white/25', 'text-white');
+          box.innerHTML = `<i data-lucide="${fallbackIcon}" class="w-5 h-5"></i>`;
+          lucide.createIcons();
+        };
+
+        img.onload = () => {
+          box.classList.remove('bg-white/20', 'backdrop-blur-sm', 'border-white/25', 'text-white');
+          box.classList.add('bg-white', 'p-1', 'border-white/40', 'shadow-sm');
+          box.innerHTML = '';
+          box.appendChild(img);
+        };
 
         img.onerror = () => {
           idx += 1;
           if (idx < candidates.length) {
             img.src = candidates[idx];
+          } else {
+            restoreLucide();
           }
         };
 
         img.src = candidates[0];
-        box.innerHTML = '';
-        box.appendChild(img);
       });
     }
 

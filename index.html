@@ -371,37 +371,35 @@
     const THEME_KEY = 'sentra_portal_theme';
     let deferredInstallPrompt = null;
 
-    // Prioritas logo:
-    // 1. Folder lokal ./logos/... di repo Sentra (jika sudah di-upload)
-    // 2. Fallback URL GitHub Pages tiap aplikasi
-    // 3. Fallback ikon Lucide jika gagal dimuat
+    // Samakan nama file di folder ./logos/ repo Sentra dengan lampiran terbaru,
+    // lalu fallback ke URL GitHub Pages tiap modul bila lokal belum tersedia.
     const APP_LOGOS = {
       'buku-saku': [
-        './logos/logo-buku-saku.png',
+        './logos/logo-buku saku.png?v=4',
         'https://reefunique.github.io/Buku-Saku/logo-buku%20saku.png'
       ],
       'buku-kas': [
-        './logos/logo-buku-kas-modern.png',
+        './logos/logo-buku kas modren_2.png?v=4',
         'https://muhammadwahyuramadhan.github.io/Buku-Kas-Modern/logo-buku%20kas%20modren.png'
       ],
       'bukubrilink': [
-        './logos/bukubrilink.png'
+        './logos/bukubrilink.png?v=4'
       ],
       'portofolio': [
-        './logos/logo-portofolio.png',
+        './logos/logo-portofolio_2.jpg?v=4',
         'https://muhammadwahyuramadhan.github.io/portofolio/logo-portofolio.png'
       ],
       'konversi': [
-        './logos/logo-konverd-dokumen.png',
-        'https://muhammadwahyuramadhan.github.io/konverd/logo-Konverd dokumen.png'
+        './logos/logo-konverd-dokumen.png?v=4',
+        'https://muhammadwahyuramadhan.github.io/konverd/logo-Konverd%20dokumen.png'
       ],
       'bouquet': [
-        './logos/logo-bouquet.png',
+        './logos/logo-bouquet_2.jpg?v=4',
         'https://reefunique.github.io/Bloom-Bouquet.id/logo-bouquet.png'
       ],
       'inventory': [
-        './logos/logo-inventaris-barang.png',
-        'https://reefunique.github.io/Inventory-Barang/logo-inventory barang.png'
+        './logos/logo-inventaris barang_2.png?v=4',
+        'https://reefunique.github.io/Inventory-Barang/logo-inventory%20barang.png'
       ]
     };
 
@@ -410,37 +408,51 @@
         const key = box.getAttribute('data-app-icon');
         const fallbackIcon = box.getAttribute('data-fallback-icon') || 'app-window';
         const candidates = (APP_LOGOS[key] || []).filter(Boolean);
-
         if (!candidates.length) return;
 
         let idx = 0;
         const img = document.createElement('img');
-        img.alt = key;
+        img.alt = `Logo ${key}`;
+        img.decoding = 'async';
 
         const restoreLucide = () => {
           box.classList.remove('bg-white', 'p-1', 'border-white/40', 'shadow-sm');
           box.classList.add('bg-white/20', 'backdrop-blur-sm', 'border-white/25', 'text-white');
+          box.setAttribute('data-logo-error', '404');
+          box.title = `File logo tidak ditemukan: ${candidates[0]}`;
           box.innerHTML = `<i data-lucide="${fallbackIcon}" class="w-5 h-5"></i>`;
           lucide.createIcons();
         };
 
-        img.onload = () => {
-          box.classList.remove('bg-white/20', 'backdrop-blur-sm', 'border-white/25', 'text-white');
-          box.classList.add('bg-white', 'p-1', 'border-white/40', 'shadow-sm');
-          box.innerHTML = '';
-          box.appendChild(img);
+        const tryNext = () => {
+          const rawUrl = candidates[idx];
+          const [pathPart, queryPart] = rawUrl.split('?');
+          const isExternal = /^https?:\/\//i.test(pathPart);
+          const safeUrl = (isExternal ? pathPart : encodeURI(pathPart)) + (queryPart ? `?${queryPart}` : '');
+
+          img.onerror = () => {
+            console.warn(`[Sentra Logo] Gagal memuat "${key}": ${safeUrl}`);
+            idx += 1;
+            if (idx < candidates.length) {
+              tryNext();
+            } else {
+              restoreLucide();
+            }
+          };
+
+          img.onload = () => {
+            box.classList.remove('bg-white/20', 'backdrop-blur-sm', 'border-white/25', 'text-white');
+            box.classList.add('bg-white', 'p-1', 'border-white/40', 'shadow-sm');
+            box.removeAttribute('data-logo-error');
+            box.removeAttribute('title');
+          };
+
+          img.src = safeUrl;
         };
 
-        img.onerror = () => {
-          idx += 1;
-          if (idx < candidates.length) {
-            img.src = candidates[idx];
-          } else {
-            restoreLucide();
-          }
-        };
-
-        img.src = candidates[0];
+        box.innerHTML = '';
+        box.appendChild(img);
+        tryNext();
       });
     }
 
